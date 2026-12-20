@@ -18,6 +18,10 @@ All servers run on Creasework infrastructure at **OVHcloud Canada** (Beauharnois
 | **[GeoPulse](https://geopulse.creasework.com/mcp-server)** | **6** | `https://geopulse.creasework.com/mcp` | `com.creasework.geopulse/geopulse` (`1.0.0`) | 15 audits/mo · 1 domain | €29 / €79 / €199/mo | [geopulse-action](https://github.com/creasework/geopulse-action) |
 | **[VatProof](https://vatproof.creasework.com/mcp-server)** | **5** | `https://vatproof.creasework.com/mcp` | `com.creasework.vatproof/vatproof` (`1.0.0`) | 25 checks/mo | €39 / €99 / €249/mo | [vatproof-cli](https://github.com/creasework/vatproof-cli) |
 
+> **Creasework All-Access Agency Pass — €199/mo or €1,990/yr (save 62% vs €523/mo separate)**
+> Pro-tier quotas across **all 7 B2B APIs & 81 MCP tools** in one subscription (**€159.20/mo** × 3 mo with code **`FOUNDING20`**).
+> [**Start Monthly (€199/mo)**](https://buy.stripe.com/3cI5kw4tO3DMdCXdHj6Vq00) · [Start Annual (€1,990/yr — 2 mo free)](https://buy.stripe.com/5kQ8wI7G04HQgP99r36Vq01) · *Dedicated Pro API key bundle across all 7 services emailed from `hello@creasework.com` within 1 hour of checkout · VAT included via Link/Stripe · 1-click cancel.*
+
 ### What Each Server Does
 - **Shotmint (51 tools):** Headless Chromium screenshots, HTML/URL/Markdown-to-PDF, Firecrawl-style scrape/crawl, pixel visual diffs, QA audits, PDF merge/split/OCR, Office `.xlsx`/`.docx`/`.pptx`, brand kits, Mermaid diagrams, watchdog monitors, webhook bins, and RFC 3161 web archives *(OAuth 2.1 + Bearer/`X-API-Key`)*.
 - **DocParse (4 tools):** Deterministic PDF/image/text invoice & receipt parser → JSON, accounting CSV, or DGFiP 18-column French FEC (`parse_invoice_url`, `parse_invoice_text`, `get_free_key`, `check_credits`).
