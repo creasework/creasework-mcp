@@ -1,12 +1,12 @@
-# Creasework Remote MCP Suite — 76 Production B2B Tools Over Streamable HTTP
+# Creasework Remote MCP Suite — 81 Production B2B Tools Over Streamable HTTP
 
 Hosted, zero-setup **Model Context Protocol (MCP)** servers by **Creasework** (`hello@creasework.com`) — no local Docker containers, no headless browser maintenance, no native bindings to rebuild. Connect **Claude Code**, **Cursor**, **VS Code / GitHub Copilot**, **Windsurf**, or **Claude Desktop** in 10 seconds over Streamable HTTP (`2025-11-25`).
 
-All servers run on Creasework infrastructure at **OVHcloud Canada** (Beauharnois, Quebec) — deterministic extraction/auditing with zero third-party LLM/AI API calls for DocParse, LeadLens, ShipCheck, RegWatch, and GeoPulse.
+All servers run on Creasework infrastructure at **OVHcloud Canada** (Beauharnois, Quebec) — deterministic extraction/auditing/compliance checks with zero third-party LLM/AI API calls for DocParse, LeadLens, ShipCheck, RegWatch, GeoPulse, and VatProof.
 
 ---
 
-## Live MCP Servers (6 Servers · 76 Tools)
+## Live MCP Servers (7 Servers · 81 Tools)
 
 | Server | Tools | Streamable HTTP Endpoint | Official MCP Registry Name | Free Tier (No Card) | Recurring Plans (Annual = 2 Mo Free) | Companion Repo |
 | --- | ---: | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ All servers run on Creasework infrastructure at **OVHcloud Canada** (Beauharnois
 | **[ShipCheck](https://shipcheck.creasework.com/mcp-server)** | **5** | `https://shipcheck.creasework.com/mcp` | `com.creasework.shipcheck/shipcheck` (`1.0.0`) | 10 audits/mo · 1 site | €19 / €49 / €149/mo | [shipcheck-action](https://github.com/creasework/shipcheck-action) |
 | **[RegWatch](https://regwatch.creasework.com/mcp-server)** | **6** | `https://regwatch.creasework.com/mcp` | `com.creasework.regwatch/regwatch` (`1.0.0`) | 15 extracts/mo | €29 / €79 / €199/mo | [regwatch-cli](https://github.com/creasework/regwatch-cli) |
 | **[GeoPulse](https://geopulse.creasework.com/mcp-server)** | **6** | `https://geopulse.creasework.com/mcp` | `com.creasework.geopulse/geopulse` (`1.0.0`) | 15 audits/mo · 1 domain | €29 / €79 / €199/mo | [geopulse-action](https://github.com/creasework/geopulse-action) |
+| **[VatProof](https://vatproof.creasework.com/mcp-server)** | **5** | `https://vatproof.creasework.com/mcp` | `com.creasework.vatproof/vatproof` (`1.0.0`) | 25 checks/mo | €39 / €99 / €249/mo | [vatproof-cli](https://github.com/creasework/vatproof-cli) |
 
 ### What Each Server Does
 - **Shotmint (51 tools):** Headless Chromium screenshots, HTML/URL/Markdown-to-PDF, Firecrawl-style scrape/crawl, pixel visual diffs, QA audits, PDF merge/split/OCR, Office `.xlsx`/`.docx`/`.pptx`, brand kits, Mermaid diagrams, watchdog monitors, webhook bins, and RFC 3161 web archives *(OAuth 2.1 + Bearer/`X-API-Key`)*.
@@ -24,6 +25,7 @@ All servers run on Creasework infrastructure at **OVHcloud Canada** (Beauharnois
 - **ShipCheck (5 tools):** 6-in-1 website health scorecard (`audit_website`, `add_monitored_site`, `list_monitored_sites`, `get_free_key`, `check_credits`) covering uptime, TLS/SSL expiry, security headers, broken links, SEO/`llms.txt`, and SPF/DMARC/MX DNS.
 - **RegWatch (6 tools):** Competitor pricing, Terms-of-Service, and changelog diff monitor (`extract_pricing`, `add_watch`, `list_watches`, `get_watch_diffs`, `get_free_key`, `check_credits`) with optional RFC 3161 proof.
 - **GeoPulse (6 tools):** 7-pillar AI Search & GEO readiness auditor (`audit_ai_readiness`, `generate_llms_txt`, `compare_geo`, `list_monitored_domains`, `get_free_key`, `check_credits`) checking AI-bot `robots.txt` rules, `/llms.txt`, JS-free extractability, JSON-LD, pricing visibility, sitemap hygiene, and WAF risk.
+- **VatProof (5 tools):** Deterministic EU/FR KYB & e-invoicing validator (`verify_eu_vat`, `lookup_french_company`, `validate_iban_bic`, `validate_facturx_xml`, `run_kyb_compliance_check`) using live EU VIES, FR INSEE `recherche-entreprises.api.gouv.fr`, `BigInt` IBAN Mod-97, zero-XXE Factur-X/EN 16931 XML, and optional RFC 3161 proof.
 
 ---
 
@@ -38,6 +40,7 @@ curl -sS -X POST https://leadlens.creasework.com/v1/keys/free
 curl -sS -X POST https://shipcheck.creasework.com/v1/keys/free
 curl -sS -X POST https://regwatch.creasework.com/v1/keys/free
 curl -sS -X POST https://geopulse.creasework.com/v1/keys/free
+curl -sS -X POST https://vatproof.creasework.com/v1/keys/free
 ```
 
 *(You can also connect without a key first and call each server's keyless `get_free_key` tool directly from your AI agent!)*
@@ -58,6 +61,7 @@ claude mcp add --transport http leadlens  https://leadlens.creasework.com/mcp  -
 claude mcp add --transport http shipcheck https://shipcheck.creasework.com/mcp --header "Authorization: Bearer YOUR_SC_KEY"
 claude mcp add --transport http regwatch  https://regwatch.creasework.com/mcp  --header "Authorization: Bearer YOUR_RW_KEY"
 claude mcp add --transport http geopulse  https://geopulse.creasework.com/mcp  --header "Authorization: Bearer YOUR_GP_KEY"
+claude mcp add --transport http vatproof  https://vatproof.creasework.com/mcp  --header "Authorization: Bearer YOUR_VP_KEY"
 ```
 
 ### 3. Cursor (`.cursor/mcp.json`)
@@ -72,7 +76,8 @@ Copy [`configs/cursor-mcp.json`](configs/cursor-mcp.json) into `.cursor/mcp.json
     "leadlens": { "url": "https://leadlens.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_LL_KEY" } },
     "shipcheck": { "url": "https://shipcheck.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_SC_KEY" } },
     "regwatch": { "url": "https://regwatch.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_RW_KEY" } },
-    "geopulse": { "url": "https://geopulse.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_GP_KEY" } }
+    "geopulse": { "url": "https://geopulse.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_GP_KEY" } },
+    "vatproof": { "url": "https://vatproof.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_VP_KEY" } }
   }
 }
 ```
@@ -89,7 +94,8 @@ Copy [`configs/vscode-mcp.json`](configs/vscode-mcp.json) into `.vscode/mcp.json
     "leadlens": { "type": "http", "url": "https://leadlens.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_LL_KEY" } },
     "shipcheck": { "type": "http", "url": "https://shipcheck.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_SC_KEY" } },
     "regwatch": { "type": "http", "url": "https://regwatch.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_RW_KEY" } },
-    "geopulse": { "type": "http", "url": "https://geopulse.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_GP_KEY" } }
+    "geopulse": { "type": "http", "url": "https://geopulse.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_GP_KEY" } },
+    "vatproof": { "type": "http", "url": "https://vatproof.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_VP_KEY" } }
   }
 }
 ```
@@ -104,7 +110,8 @@ Copy [`configs/vscode-mcp.json`](configs/vscode-mcp.json) into `.vscode/mcp.json
     "leadlens": { "serverUrl": "https://leadlens.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_LL_KEY" } },
     "shipcheck": { "serverUrl": "https://shipcheck.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_SC_KEY" } },
     "regwatch": { "serverUrl": "https://regwatch.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_RW_KEY" } },
-    "geopulse": { "serverUrl": "https://geopulse.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_GP_KEY" } }
+    "geopulse": { "serverUrl": "https://geopulse.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_GP_KEY" } },
+    "vatproof": { "serverUrl": "https://vatproof.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_VP_KEY" } }
   }
 }
 ```
@@ -138,6 +145,9 @@ Every paid plan includes **instant API key delivery on redirect**, **VAT include
 | **ShipCheck** *(5 tools)* | [€19/mo](https://shipcheck.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€49/mo](https://shipcheck.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€149/mo](https://shipcheck.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
 | **RegWatch** *(6 tools)* | [€29/mo](https://regwatch.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€79/mo](https://regwatch.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€199/mo](https://regwatch.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
 | **GeoPulse** *(6 tools)* | [€29/mo](https://geopulse.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€79/mo](https://geopulse.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€199/mo](https://geopulse.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
+| **VatProof** *(5 tools)* | [€39/mo](https://vatproof.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€99/mo](https://vatproof.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€249/mo](https://vatproof.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
+
+> **Founding members:** use code **`FOUNDING20`** at checkout for **20% off your first 3 months** across all 7 servers.
 
 ---
 
@@ -151,11 +161,12 @@ All servers are registered under the DNS-verified `com.creasework.*` namespace o
 - `com.creasework.shipcheck/shipcheck` — `v1.0.0` · [`/.well-known/mcp-registry-auth`](https://shipcheck.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://shipcheck.creasework.com/mcp/server-card)
 - `com.creasework.regwatch/regwatch` — `v1.0.0` · [`/.well-known/mcp-registry-auth`](https://regwatch.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://regwatch.creasework.com/mcp/server-card)
 - `com.creasework.geopulse/geopulse` — `v1.0.0` · [`/.well-known/mcp-registry-auth`](https://geopulse.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://geopulse.creasework.com/mcp/server-card)
+- `com.creasework.vatproof/vatproof` — `v1.0.0` · [`/.well-known/mcp-registry-auth`](https://vatproof.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://vatproof.creasework.com/mcp/server-card)
 
 ---
 
 ## Support & License
 
 - **Operated by:** Creasework (`hello@creasework.com`)
-- **Compliance note:** RFC 3161 captures on Shotmint and RegWatch provide SHA-256 hashes + independent `freetsa.org` timestamp tokens; they are technical captures, not notary, bailiff, or eIDAS-qualified timestamps.
+- **Compliance note:** RFC 3161 captures on Shotmint, RegWatch, and VatProof provide SHA-256 hashes + independent `freetsa.org` timestamp tokens; they are technical captures, not notary, bailiff, or eIDAS-qualified timestamps.
 - **License:** MIT (configuration files & documentation in this repository).

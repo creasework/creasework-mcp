@@ -38,6 +38,13 @@
       "headers": {
         "Authorization": "Bearer YOUR_GP_KEY"
       }
+    },
+    "vatproof": {
+      "type": "http",
+      "url": "https://vatproof.creasework.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_VP_KEY"
+      }
     }
   }
 }

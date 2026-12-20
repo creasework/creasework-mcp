@@ -32,6 +32,12 @@
       "headers": {
         "X-API-Key": "YOUR_GP_KEY"
       }
+    },
+    "vatproof": {
+      "url": "https://vatproof.creasework.com/mcp",
+      "headers": {
+        "X-API-Key": "YOUR_VP_KEY"
+      }
     }
   }
 }
