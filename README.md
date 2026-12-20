@@ -19,7 +19,7 @@ All servers run on Creasework infrastructure at **OVHcloud Canada** (Beauharnois
 | **[VatProof](https://vatproof.creasework.com/mcp-server)** | **5** | `https://vatproof.creasework.com/mcp` | `com.creasework.vatproof/vatproof` (`1.0.0`) | 25 checks/mo | €39 / €99 / €249/mo | [vatproof-cli](https://github.com/creasework/vatproof-cli) |
 
 > **Creasework All-Access Agency Pass — €199/mo or €1,990/yr (save 62% vs €523/mo separate)**
-> Pro-tier quotas across **all 7 B2B APIs & 81 MCP tools** in one subscription (**€159.20/mo** × 3 mo with code **`FOUNDING20`**).
+> Pro-tier quotas across **all 7 B2B APIs & 81 MCP tools** in one subscription (**€159.20/mo** × 3 mo — enter code **`FOUNDING20`** on Payment Link checkout).
 > [**Start Monthly (€199/mo)**](https://buy.stripe.com/3cI5kw4tO3DMdCXdHj6Vq00) · [Start Annual (€1,990/yr — 2 mo free)](https://buy.stripe.com/5kQ8wI7G04HQgP99r36Vq01) · *Dedicated Pro API key bundle across all 7 services emailed from `hello@creasework.com` within 1 hour of checkout · VAT included via Link/Stripe · 1-click cancel.*
 
 ### What Each Server Does
@@ -151,7 +151,7 @@ Every paid plan includes **instant API key delivery on redirect**, **VAT include
 | **GeoPulse** *(6 tools)* | [€29/mo](https://geopulse.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€79/mo](https://geopulse.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€199/mo](https://geopulse.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
 | **VatProof** *(5 tools)* | [€39/mo](https://vatproof.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€99/mo](https://vatproof.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€249/mo](https://vatproof.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
 
-> **Founding members:** use code **`FOUNDING20`** at checkout for **20% off your first 3 months** across all 7 servers.
+> **Founding Member rate:** **20% off your first 3 months auto-applied at checkout** (`FOUNDING20`) across all 7 individual servers. Also on **[RapidAPI Marketplace (8 Public APIs)](https://rapidapi.com/team/creasework-creasework-default)**.
 
 ---
 
