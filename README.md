@@ -1,0 +1,161 @@
+# Creasework Remote MCP Suite — 76 Production B2B Tools Over Streamable HTTP
+
+Hosted, zero-setup **Model Context Protocol (MCP)** servers by **Creasework** (`hello@creasework.com`) — no local Docker containers, no headless browser maintenance, no native bindings to rebuild. Connect **Claude Code**, **Cursor**, **VS Code / GitHub Copilot**, **Windsurf**, or **Claude Desktop** in 10 seconds over Streamable HTTP (`2025-11-25`).
+
+All servers run on Creasework infrastructure at **OVHcloud Canada** (Beauharnois, Quebec) — deterministic extraction/auditing with zero third-party LLM/AI API calls for DocParse, LeadLens, ShipCheck, RegWatch, and GeoPulse.
+
+---
+
+## Live MCP Servers (6 Servers · 76 Tools)
+
+| Server | Tools | Streamable HTTP Endpoint | Official MCP Registry Name | Free Tier (No Card) | Recurring Plans (Annual = 2 Mo Free) | Companion Repo |
+| --- | ---: | --- | --- | --- | --- | --- |
+| **[Shotmint](https://shotmint.creasework.com/mcp-server)** | **51** | `https://shotmint.creasework.com/mcp` | `com.creasework.shotmint/shotmint` (`1.5.0`) | 15 credits/mo | €15 / €39 / €129/mo | [shotmint-skill](https://github.com/creasework/shotmint-skill) |
+| **[DocParse](https://docparse.creasework.com/mcp-server)** | **4** | `https://docparse.creasework.com/mcp` | `com.creasework.docparse/docparse` (`1.0.0`) | 15 docs/mo | €29 / €79 / €199/mo | [docparse-cli](https://github.com/creasework/docparse-cli) |
+| **[LeadLens](https://leadlens.creasework.com/mcp-server)** | **4** | `https://leadlens.creasework.com/mcp` | `com.creasework.leadlens/leadlens` (`1.0.0`) | 25 domains/mo | €39 / €99 / €249/mo | [leadlens-cli](https://github.com/creasework/leadlens-cli) |
+| **[ShipCheck](https://shipcheck.creasework.com/mcp-server)** | **5** | `https://shipcheck.creasework.com/mcp` | `com.creasework.shipcheck/shipcheck` (`1.0.0`) | 10 audits/mo · 1 site | €19 / €49 / €149/mo | [shipcheck-action](https://github.com/creasework/shipcheck-action) |
+| **[RegWatch](https://regwatch.creasework.com/mcp-server)** | **6** | `https://regwatch.creasework.com/mcp` | `com.creasework.regwatch/regwatch` (`1.0.0`) | 15 extracts/mo | €29 / €79 / €199/mo | [regwatch-cli](https://github.com/creasework/regwatch-cli) |
+| **[GeoPulse](https://geopulse.creasework.com/mcp-server)** | **6** | `https://geopulse.creasework.com/mcp` | `com.creasework.geopulse/geopulse` (`1.0.0`) | 15 audits/mo · 1 domain | €29 / €79 / €199/mo | [geopulse-action](https://github.com/creasework/geopulse-action) |
+
+### What Each Server Does
+- **Shotmint (51 tools):** Headless Chromium screenshots, HTML/URL/Markdown-to-PDF, Firecrawl-style scrape/crawl, pixel visual diffs, QA audits, PDF merge/split/OCR, Office `.xlsx`/`.docx`/`.pptx`, brand kits, Mermaid diagrams, watchdog monitors, webhook bins, and RFC 3161 web archives *(OAuth 2.1 + Bearer/`X-API-Key`)*.
+- **DocParse (4 tools):** Deterministic PDF/image/text invoice & receipt parser → JSON, accounting CSV, or DGFiP 18-column French FEC (`parse_invoice_url`, `parse_invoice_text`, `get_free_key`, `check_credits`).
+- **LeadLens (4 tools):** B2B domain enrichment detecting 56 tech-stack signals, email infrastructure (MX/SPF/DMARC), pricing/careers cues, and GDPR-clean role emails.
+- **ShipCheck (5 tools):** 6-in-1 website health scorecard (`audit_website`, `add_monitored_site`, `list_monitored_sites`, `get_free_key`, `check_credits`) covering uptime, TLS/SSL expiry, security headers, broken links, SEO/`llms.txt`, and SPF/DMARC/MX DNS.
+- **RegWatch (6 tools):** Competitor pricing, Terms-of-Service, and changelog diff monitor (`extract_pricing`, `add_watch`, `list_watches`, `get_watch_diffs`, `get_free_key`, `check_credits`) with optional RFC 3161 proof.
+- **GeoPulse (6 tools):** 7-pillar AI Search & GEO readiness auditor (`audit_ai_readiness`, `generate_llms_txt`, `compare_geo`, `list_monitored_domains`, `get_free_key`, `check_credits`) checking AI-bot `robots.txt` rules, `/llms.txt`, JS-free extractability, JSON-LD, pricing visibility, sitemap hygiene, and WAF risk.
+
+---
+
+## 10-Second Setup
+
+### 1. Mint Free API Keys (No Signup, No Card)
+
+```bash
+curl -sS -X POST https://shotmint.creasework.com/v1/keys/free
+curl -sS -X POST https://docparse.creasework.com/v1/keys/free
+curl -sS -X POST https://leadlens.creasework.com/v1/keys/free
+curl -sS -X POST https://shipcheck.creasework.com/v1/keys/free
+curl -sS -X POST https://regwatch.creasework.com/v1/keys/free
+curl -sS -X POST https://geopulse.creasework.com/v1/keys/free
+```
+
+*(You can also connect without a key first and call each server's keyless `get_free_key` tool directly from your AI agent!)*
+
+---
+
+### 2. Claude Code (`claude mcp add --transport http`)
+
+Ready-to-run script: [`configs/claude-code-commands.sh`](configs/claude-code-commands.sh)
+
+```bash
+# Shotmint supports 1-click OAuth 2.1 (no API key needed) or Bearer token:
+claude mcp add --transport http shotmint https://shotmint.creasework.com/mcp
+
+# Add any other Creasework server with your Bearer key:
+claude mcp add --transport http docparse  https://docparse.creasework.com/mcp  --header "Authorization: Bearer YOUR_DP_KEY"
+claude mcp add --transport http leadlens  https://leadlens.creasework.com/mcp  --header "Authorization: Bearer YOUR_LL_KEY"
+claude mcp add --transport http shipcheck https://shipcheck.creasework.com/mcp --header "Authorization: Bearer YOUR_SC_KEY"
+claude mcp add --transport http regwatch  https://regwatch.creasework.com/mcp  --header "Authorization: Bearer YOUR_RW_KEY"
+claude mcp add --transport http geopulse  https://geopulse.creasework.com/mcp  --header "Authorization: Bearer YOUR_GP_KEY"
+```
+
+### 3. Cursor (`.cursor/mcp.json`)
+
+Copy [`configs/cursor-mcp.json`](configs/cursor-mcp.json) into `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global):
+
+```json
+{
+  "mcpServers": {
+    "shotmint": { "url": "https://shotmint.creasework.com/mcp" },
+    "docparse": { "url": "https://docparse.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_DP_KEY" } },
+    "leadlens": { "url": "https://leadlens.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_LL_KEY" } },
+    "shipcheck": { "url": "https://shipcheck.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_SC_KEY" } },
+    "regwatch": { "url": "https://regwatch.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_RW_KEY" } },
+    "geopulse": { "url": "https://geopulse.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_GP_KEY" } }
+  }
+}
+```
+
+### 4. VS Code / GitHub Copilot (`.vscode/mcp.json`)
+
+Copy [`configs/vscode-mcp.json`](configs/vscode-mcp.json) into `.vscode/mcp.json`:
+
+```json
+{
+  "servers": {
+    "shotmint": { "type": "http", "url": "https://shotmint.creasework.com/mcp" },
+    "docparse": { "type": "http", "url": "https://docparse.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_DP_KEY" } },
+    "leadlens": { "type": "http", "url": "https://leadlens.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_LL_KEY" } },
+    "shipcheck": { "type": "http", "url": "https://shipcheck.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_SC_KEY" } },
+    "regwatch": { "type": "http", "url": "https://regwatch.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_RW_KEY" } },
+    "geopulse": { "type": "http", "url": "https://geopulse.creasework.com/mcp", "headers": { "Authorization": "Bearer YOUR_GP_KEY" } }
+  }
+}
+```
+
+### 5. Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "shotmint": { "serverUrl": "https://shotmint.creasework.com/mcp" },
+    "docparse": { "serverUrl": "https://docparse.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_DP_KEY" } },
+    "leadlens": { "serverUrl": "https://leadlens.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_LL_KEY" } },
+    "shipcheck": { "serverUrl": "https://shipcheck.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_SC_KEY" } },
+    "regwatch": { "serverUrl": "https://regwatch.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_RW_KEY" } },
+    "geopulse": { "serverUrl": "https://geopulse.creasework.com/mcp", "headers": { "X-API-Key": "YOUR_GP_KEY" } }
+  }
+}
+```
+
+### 6. Claude Desktop (`claude_desktop_config.json`)
+
+For Claude.ai / Claude Desktop remote connectors, **Shotmint** supports native OAuth 2.1 at `https://shotmint.creasework.com/mcp` (zero manual API key pasting). For all other servers, add them via Claude Desktop's Custom Connector UI or `mcp-remote`:
+
+```json
+{
+  "mcpServers": {
+    "docparse": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://docparse.creasework.com/mcp", "--header", "X-API-Key:YOUR_DP_KEY"]
+    }
+  }
+}
+```
+
+---
+
+## Direct Recurring Subscriptions (EUR · 2 Months Free Annual)
+
+Every paid plan includes **instant API key delivery on redirect**, **VAT included & B2B invoice via Link (Stripe)**, **automatic refund on failed calls**, and **1-click cancellation anytime in the Billing Portal**:
+
+| Product | Starter | Pro *(Recommended)* | Agency |
+| --- | --- | --- | --- |
+| **Shotmint** *(51 tools)* | [€15/mo](https://shotmint.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€39/mo](https://shotmint.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€129/mo](https://shotmint.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
+| **DocParse** *(4 tools)* | [€29/mo](https://docparse.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€79/mo](https://docparse.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€199/mo](https://docparse.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
+| **LeadLens** *(4 tools)* | [€39/mo](https://leadlens.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€99/mo](https://leadlens.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€249/mo](https://leadlens.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
+| **ShipCheck** *(5 tools)* | [€19/mo](https://shipcheck.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€49/mo](https://shipcheck.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€149/mo](https://shipcheck.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
+| **RegWatch** *(6 tools)* | [€29/mo](https://regwatch.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€79/mo](https://regwatch.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€199/mo](https://regwatch.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
+| **GeoPulse** *(6 tools)* | [€29/mo](https://geopulse.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€79/mo](https://geopulse.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€199/mo](https://geopulse.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
+
+---
+
+## Official MCP Registry Verification
+
+All servers are registered under the DNS-verified `com.creasework.*` namespace on [`registry.modelcontextprotocol.io`](https://registry.modelcontextprotocol.io):
+
+- `com.creasework.shotmint/shotmint` — `v1.5.0` · [`/.well-known/mcp-registry-auth`](https://shotmint.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://shotmint.creasework.com/mcp/server-card)
+- `com.creasework.docparse/docparse` — `v1.0.0` · [`/.well-known/mcp-registry-auth`](https://docparse.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://docparse.creasework.com/mcp/server-card)
+- `com.creasework.leadlens/leadlens` — `v1.0.0` · [`/.well-known/mcp-registry-auth`](https://leadlens.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://leadlens.creasework.com/mcp/server-card)
+- `com.creasework.shipcheck/shipcheck` — `v1.0.0` · [`/.well-known/mcp-registry-auth`](https://shipcheck.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://shipcheck.creasework.com/mcp/server-card)
+- `com.creasework.regwatch/regwatch` — `v1.0.0` · [`/.well-known/mcp-registry-auth`](https://regwatch.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://regwatch.creasework.com/mcp/server-card)
+- `com.creasework.geopulse/geopulse` — `v1.0.0` · [`/.well-known/mcp-registry-auth`](https://geopulse.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://geopulse.creasework.com/mcp/server-card)
+
+---
+
+## Support & License
+
+- **Operated by:** Creasework (`hello@creasework.com`)
+- **Compliance note:** RFC 3161 captures on Shotmint and RegWatch provide SHA-256 hashes + independent `freetsa.org` timestamp tokens; they are technical captures, not notary, bailiff, or eIDAS-qualified timestamps.
+- **License:** MIT (configuration files & documentation in this repository).
