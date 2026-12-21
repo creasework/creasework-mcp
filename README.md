@@ -143,13 +143,13 @@ Every paid plan includes **instant API key delivery on redirect**, **VAT include
 
 | Product | Starter | Pro *(Recommended)* | Agency |
 | --- | --- | --- | --- |
-| **Shotmint** *(51 tools)* | [€15/mo](https://shotmint.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€39/mo](https://shotmint.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€129/mo](https://shotmint.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
-| **DocParse** *(4 tools)* | [€29/mo](https://docparse.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€79/mo](https://docparse.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€199/mo](https://docparse.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
-| **LeadLens** *(4 tools)* | [€39/mo](https://leadlens.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€99/mo](https://leadlens.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€249/mo](https://leadlens.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
-| **ShipCheck** *(5 tools)* | [€19/mo](https://shipcheck.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€49/mo](https://shipcheck.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€149/mo](https://shipcheck.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
-| **RegWatch** *(6 tools)* | [€29/mo](https://regwatch.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€79/mo](https://regwatch.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€199/mo](https://regwatch.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
-| **GeoPulse** *(6 tools)* | [€29/mo](https://geopulse.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€79/mo](https://geopulse.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€199/mo](https://geopulse.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
-| **VatProof** *(5 tools)* | [€39/mo](https://vatproof.creasework.com/buy/instant?pack=starter_monthly&ref=github_mcp) | [€99/mo](https://vatproof.creasework.com/buy/instant?pack=pro_monthly&ref=github_mcp) | [€249/mo](https://vatproof.creasework.com/buy/instant?pack=agency_monthly&ref=github_mcp) |
+| **Shotmint** *(51 tools)* | [€15/mo](https://shotmint.creasework.com/pricing?ref=github_mcp) | [€39/mo](https://shotmint.creasework.com/pricing?ref=github_mcp) | [€129/mo](https://shotmint.creasework.com/pricing?ref=github_mcp) |
+| **DocParse** *(4 tools)* | [€29/mo](https://docparse.creasework.com/pricing?ref=github_mcp) | [€79/mo](https://docparse.creasework.com/pricing?ref=github_mcp) | [€199/mo](https://docparse.creasework.com/pricing?ref=github_mcp) |
+| **LeadLens** *(4 tools)* | [€39/mo](https://leadlens.creasework.com/pricing?ref=github_mcp) | [€99/mo](https://leadlens.creasework.com/pricing?ref=github_mcp) | [€249/mo](https://leadlens.creasework.com/pricing?ref=github_mcp) |
+| **ShipCheck** *(5 tools)* | [€19/mo](https://shipcheck.creasework.com/pricing?ref=github_mcp) | [€49/mo](https://shipcheck.creasework.com/pricing?ref=github_mcp) | [€149/mo](https://shipcheck.creasework.com/pricing?ref=github_mcp) |
+| **RegWatch** *(6 tools)* | [€29/mo](https://regwatch.creasework.com/pricing?ref=github_mcp) | [€79/mo](https://regwatch.creasework.com/pricing?ref=github_mcp) | [€199/mo](https://regwatch.creasework.com/pricing?ref=github_mcp) |
+| **GeoPulse** *(6 tools)* | [€29/mo](https://geopulse.creasework.com/pricing?ref=github_mcp) | [€79/mo](https://geopulse.creasework.com/pricing?ref=github_mcp) | [€199/mo](https://geopulse.creasework.com/pricing?ref=github_mcp) |
+| **VatProof** *(5 tools)* | [€39/mo](https://vatproof.creasework.com/pricing?ref=github_mcp) | [€99/mo](https://vatproof.creasework.com/pricing?ref=github_mcp) | [€249/mo](https://vatproof.creasework.com/pricing?ref=github_mcp) |
 
 > **Founding Member rate:** **20% off your first 3 months auto-applied at checkout** (`FOUNDING20`) across all 7 individual servers. Also on **[RapidAPI Marketplace (8 Public APIs)](https://rapidapi.com/team/creasework-creasework-default)**.
 
