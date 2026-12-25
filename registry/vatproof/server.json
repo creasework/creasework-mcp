@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.creasework.vatproof/vatproof",
+  "description": "7 EU KYB & e-invoicing tools: VIES VAT, INSEE SIRET, IBAN Mod-97 & Factur-X XML. Free 25/mo.",
+  "title": "VatProof: EU VIES VAT, FR SIRET, IBAN & Factur-X KYB API",
+  "repository": {
+    "url": "https://github.com/creasework/vatproof-cli",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "websiteUrl": "https://vatproof.creasework.com/mcp-server",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vatproof.creasework.com/mcp",
+      "headers": [
+        {
+          "description": "Bearer API key (X-API-Key also works). 25 free checks/mo via get_free_key or POST https://vatproof.creasework.com/v1/keys/free. Solo from EUR 7.20/mo w/ FOUNDING20: https://vatproof.creasework.com/pricing",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

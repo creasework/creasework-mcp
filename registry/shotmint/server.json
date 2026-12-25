@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.creasework.shotmint/shotmint",
+  "description": "51 OAuth 2.1 Chromium tools: screenshots, PDFs, OCR, charts, QA & RFC 3161 ProofVault. Free 15/mo.",
+  "title": "Shotmint: 51 Web, PDF, Visual Diff & RFC 3161 Archive Tools",
+  "repository": {
+    "url": "https://github.com/creasework/shotmint-skill",
+    "source": "github"
+  },
+  "version": "1.6.0",
+  "websiteUrl": "https://shotmint.creasework.com/mcp-server",
+  "icons": [
+    {
+      "src": "https://shotmint.creasework.com/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shotmint.creasework.com/mcp",
+      "headers": [
+        {
+          "description": "OAuth 2.1 one-click sign-in or Bearer API key (X-API-Key also works). 15 free/mo. Plans from EUR 12/mo w/ FOUNDING20 (20% off 3 mo): https://shotmint.creasework.com/pricing",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    },
+    {
+      "type": "sse",
+      "url": "https://shotmint.creasework.com/sse",
+      "headers": [
+        {
+          "description": "OAuth 2.1 one-click sign-in or Bearer API key (X-API-Key also works). 15 free/mo. Plans from EUR 12/mo w/ FOUNDING20 (20% off 3 mo): https://shotmint.creasework.com/pricing",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

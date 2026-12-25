@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.creasework.regwatch/regwatch",
+  "description": "6 OAuth 2.1 competitor pricing & ToS diff monitoring tools with webhooks. Free weekly watch.",
+  "title": "RegWatch: Competitor Pricing, ToS & Changelog Diff Monitor",
+  "repository": {
+    "url": "https://github.com/creasework/regwatch-cli",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "websiteUrl": "https://regwatch.creasework.com/mcp-server",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://regwatch.creasework.com/mcp",
+      "headers": [
+        {
+          "description": "OAuth 2.1 one-click sign-in or Bearer API key (X-API-Key also works). Free weekly watch. Solo from EUR 7.20/mo w/ FOUNDING20: https://regwatch.creasework.com/pricing",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

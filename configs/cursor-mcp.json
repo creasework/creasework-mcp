@@ -3,35 +3,20 @@
     "shotmint": {
       "url": "https://shotmint.creasework.com/mcp"
     },
-    "docparse": {
-      "url": "https://docparse.creasework.com/mcp",
-      "headers": {
-        "X-API-Key": "YOUR_DP_KEY"
-      }
-    },
-    "leadlens": {
-      "url": "https://leadlens.creasework.com/mcp",
-      "headers": {
-        "X-API-Key": "YOUR_LL_KEY"
-      }
-    },
-    "shipcheck": {
-      "url": "https://shipcheck.creasework.com/mcp",
-      "headers": {
-        "X-API-Key": "YOUR_SC_KEY"
-      }
+    "geopulse": {
+      "url": "https://geopulse.creasework.com/mcp"
     },
     "regwatch": {
-      "url": "https://regwatch.creasework.com/mcp",
-      "headers": {
-        "X-API-Key": "YOUR_RW_KEY"
-      }
+      "url": "https://regwatch.creasework.com/mcp"
     },
-    "geopulse": {
-      "url": "https://geopulse.creasework.com/mcp",
-      "headers": {
-        "X-API-Key": "YOUR_GP_KEY"
-      }
+    "shipcheck": {
+      "url": "https://shipcheck.creasework.com/mcp"
+    },
+    "docparse": {
+      "url": "https://docparse.creasework.com/mcp"
+    },
+    "leadlens": {
+      "url": "https://leadlens.creasework.com/mcp"
     },
     "vatproof": {
       "url": "https://vatproof.creasework.com/mcp",

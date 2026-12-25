@@ -4,46 +4,31 @@
       "type": "http",
       "url": "https://shotmint.creasework.com/mcp"
     },
-    "docparse": {
+    "geopulse": {
       "type": "http",
-      "url": "https://docparse.creasework.com/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_DP_KEY"
-      }
-    },
-    "leadlens": {
-      "type": "http",
-      "url": "https://leadlens.creasework.com/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_LL_KEY"
-      }
-    },
-    "shipcheck": {
-      "type": "http",
-      "url": "https://shipcheck.creasework.com/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_SC_KEY"
-      }
+      "url": "https://geopulse.creasework.com/mcp"
     },
     "regwatch": {
       "type": "http",
-      "url": "https://regwatch.creasework.com/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_RW_KEY"
-      }
+      "url": "https://regwatch.creasework.com/mcp"
     },
-    "geopulse": {
+    "shipcheck": {
       "type": "http",
-      "url": "https://geopulse.creasework.com/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_GP_KEY"
-      }
+      "url": "https://shipcheck.creasework.com/mcp"
+    },
+    "docparse": {
+      "type": "http",
+      "url": "https://docparse.creasework.com/mcp"
+    },
+    "leadlens": {
+      "type": "http",
+      "url": "https://leadlens.creasework.com/mcp"
     },
     "vatproof": {
       "type": "http",
       "url": "https://vatproof.creasework.com/mcp",
       "headers": {
-        "Authorization": "Bearer YOUR_VP_KEY"
+        "X-API-Key": "YOUR_VP_KEY"
       }
     }
   }
