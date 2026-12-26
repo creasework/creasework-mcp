@@ -6,26 +6,29 @@ Hosted, zero-setup **Model Context Protocol (MCP)** servers by **Creasework** (`
 
 ---
 
-## Live MCP Servers (7 Servers · 83 Tools · 6/7 OAuth 2.1)
+## Live MCP Servers (7 Servers · 83 Tools · 6/7 OAuth 2.1 · Glama 8/8 Indexed)
+
+**Glama status:** **8/8 indexed** (**7/7 Healthy, 100% uptime**) — **Shotmint `1.6.1`** (`streamable-http`-only, Grade `B`), **6 companions** (`1.1.0`, Grade `A`), plus Zoneproof (frozen).
 
 | Server | Tools | Live Version | Auth | Streamable HTTP Endpoint | Free Tier (No Card) | Recurring Plans (`FOUNDING20` × 3 mo · reg.) | Companion Repo |
 | --- | ---: | :---: | :---: | --- | --- | --- | --- |
-| **[Shotmint](https://shotmint.creasework.com/mcp-server)** | **51** | `1.4.0` *(reg. `1.6.0`)* | **OAuth 2.1 + PKCE** | `https://shotmint.creasework.com/mcp` | 15 credits/mo | €12 / €31.20 / €103.20/mo *(reg. €15 / €39 / €129)* | [shotmint-skill](https://github.com/creasework/shotmint-skill) |
-| **[GeoPulse](https://geopulse.creasework.com/mcp-server)** | **7** | `1.1.0` | **OAuth 2.1 + PKCE** | `https://geopulse.creasework.com/mcp` | 15 audits/mo · 1 domain | Solo €7.20 (€9) · €23.20 / €63.20 / €159.20/mo | [geopulse-action](https://github.com/creasework/geopulse-action) |
-| **[RegWatch](https://regwatch.creasework.com/mcp-server)** | **6** | `1.1.0` | **OAuth 2.1 + PKCE** | `https://regwatch.creasework.com/mcp` | 1 weekly watch · 15 extracts/mo | Solo €7.20 (€9) · €23.20 / €63.20 / €159.20/mo | [regwatch-cli](https://github.com/creasework/regwatch-cli) |
-| **[ShipCheck](https://shipcheck.creasework.com/mcp-server)** | **6** | `1.1.0` | **OAuth 2.1 + PKCE** | `https://shipcheck.creasework.com/mcp` | 10 audits/mo · 1 site | Solo €7.20 (€9) · €15.20 / €39.20 / €119.20/mo | [shipcheck-action](https://github.com/creasework/shipcheck-action) |
-| **[DocParse](https://docparse.creasework.com/mcp-server)** | **3** | `1.1.0` | **OAuth 2.1 + PKCE** | `https://docparse.creasework.com/mcp` | 15 docs/mo | Solo €7.20 (€9) · €23.20 / €63.20 / €159.20/mo | [docparse-cli](https://github.com/creasework/docparse-cli) |
-| **[LeadLens](https://leadlens.creasework.com/mcp-server)** | **3** | `1.1.0` | **OAuth 2.1 + PKCE** | `https://leadlens.creasework.com/mcp` | 25 domains/mo | Solo €7.20 (€9) · €31.20 / €79.20 / €199.20/mo | [leadlens-cli](https://github.com/creasework/leadlens-cli) |
-| **[VatProof](https://vatproof.creasework.com/mcp-server)** | **7** | `1.0.0` *(reg. `1.1.0`)* | API Key / `get_free_key` | `https://vatproof.creasework.com/mcp` | 25 checks/mo | Solo €7.20 (€9) · €31.20 / €79.20 / €199.20/mo | [vatproof-cli](https://github.com/creasework/vatproof-cli) |
+| **[Shotmint](https://shotmint.creasework.com/mcp-server)** | **51** | `1.4.0` *(reg. `1.6.1`, Glama `B`)* | **OAuth 2.1 + PKCE** | `https://shotmint.creasework.com/mcp` | 15 credits/mo | €12 / €31.20 / €103.20/mo *(reg. €15 / €39 / €129)* | [shotmint-skill](https://github.com/creasework/shotmint-skill) |
+| **[GeoPulse](https://geopulse.creasework.com/mcp-server)** | **7** | `1.1.0` *(Glama `A`)* | **OAuth 2.1 + PKCE** | `https://geopulse.creasework.com/mcp` | 15 audits/mo · 1 domain | Solo €7.20 (€9) · €23.20 / €63.20 / €159.20/mo | [geopulse-action](https://github.com/creasework/geopulse-action) |
+| **[RegWatch](https://regwatch.creasework.com/mcp-server)** | **6** | `1.1.0` *(Glama `A`)* | **OAuth 2.1 + PKCE** | `https://regwatch.creasework.com/mcp` | 1 weekly watch · 15 extracts/mo | Solo €7.20 (€9) · €23.20 / €63.20 / €159.20/mo | [regwatch-cli](https://github.com/creasework/regwatch-cli) |
+| **[ShipCheck](https://shipcheck.creasework.com/mcp-server)** | **6** | `1.1.0` *(Glama `A`)* | **OAuth 2.1 + PKCE** | `https://shipcheck.creasework.com/mcp` | 10 audits/mo · 1 site | Solo €7.20 (€9) · €15.20 / €39.20 / €119.20/mo | [shipcheck-action](https://github.com/creasework/shipcheck-action) |
+| **[DocParse](https://docparse.creasework.com/mcp-server)** | **3** | `1.1.0` *(Glama `A`)* | **OAuth 2.1 + PKCE** | `https://docparse.creasework.com/mcp` | 15 docs/mo | Solo €7.20 (€9) · €23.20 / €63.20 / €159.20/mo | [docparse-cli](https://github.com/creasework/docparse-cli) |
+| **[LeadLens](https://leadlens.creasework.com/mcp-server)** | **3** | `1.1.0` *(Glama `A`)* | **OAuth 2.1 + PKCE** | `https://leadlens.creasework.com/mcp` | 25 domains/mo | Solo €7.20 (€9) · €31.20 / €79.20 / €199.20/mo | [leadlens-cli](https://github.com/creasework/leadlens-cli) |
+| **[VatProof](https://vatproof.creasework.com/mcp-server)** | **7** | `1.0.0` *(reg. `1.1.0`, Glama `A`)* | API Key / `get_free_key` | `https://vatproof.creasework.com/mcp` | 25 checks/mo | Solo €7.20 (€9) · €31.20 / €79.20 / €199.20/mo | [vatproof-cli](https://github.com/creasework/vatproof-cli) |
 
 > **Creasework Builder Pass — €29/mo or €290/yr (save 58% vs €55.20/mo Founding, €69/mo reg.: 6× Solo + Shotmint Starter)**
-> Solo-tier API & MCP quotas across **all 7 B2B services & 83 MCP tools** (6/7 with OAuth 2.1 + PKCE sign-in) in one subscription (**€23.20/mo** × 3 mo with `FOUNDING20` · **€232/yr** Yr 1). Instant self-serve Solo API keys across DocParse, VatProof, ShipCheck, GeoPulse, LeadLens & RegWatch on redirect (+ Shotmint Starter 3,000 cr/mo provisioned via claim ref within 1 business hour — zero extra charge).
-> [**Start Monthly (€23.20/mo × 3 mo)**](https://buy.stripe.com/3cI6oA8K4gqy9mH1YB6Vq04?prefilled_promo_code=FOUNDING20) · [Start Annual (€232/yr Yr 1)](https://buy.stripe.com/4gM5kwe4ob6e8iDcDf6Vq05?prefilled_promo_code=FOUNDING20) · [Details](https://creasework.com/#builder-pass) · *VAT included & B2B invoice via Link/Stripe · 1-click cancel.*
+> Solo-tier API & MCP quotas across **all 7 B2B services & 83 MCP tools** (6/7 with OAuth 2.1 + PKCE sign-in) in one subscription (**€23.20/mo** × 3 mo with `FOUNDING20` · **€232/yr** Yr 1). **All 7/7 API keys provisioned instantly on redirect** — 6 Solo keys (DocParse, VatProof, ShipCheck, GeoPulse, LeadLens, RegWatch) + **Shotmint Starter 3,000 cr/mo**.
+> [**Start Monthly (€23.20/mo × 3 mo)**](https://buy.stripe.com/3cI6oA8K4gqy9mH1YB6Vq04?prefilled_promo_code=FOUNDING20) · [Start Annual (€232/yr Yr 1)](https://buy.stripe.com/4gM5kwe4ob6e8iDcDf6Vq05?prefilled_promo_code=FOUNDING20) · [Suite Pricing & Details](https://creasework.com/pricing/) · *VAT included & B2B invoice via Link/Stripe · 1-click cancel.*
 >
 > **Creasework All-Access Agency Pass — €199/mo or €1,990/yr (save 62% vs €523/mo separate)**
-> Pro-tier quotas across **all 7 B2B APIs & 83 MCP tools** in one subscription (**€159.20/mo** × 3 mo — enter code **`FOUNDING20`** on Payment Link checkout).
-> [**Start Monthly (€199/mo)**](https://buy.stripe.com/3cI5kw4tO3DMdCXdHj6Vq00) · [Start Annual (€1,990/yr — 2 mo free)](https://buy.stripe.com/5kQ8wI7G04HQgP99r36Vq01) · *Dedicated Pro API key bundle across all 7 services emailed from `hello@creasework.com` within 1 hour of checkout · VAT included via Link/Stripe · 1-click cancel.*
+> Pro-tier quotas across **all 7 B2B APIs & 83 MCP tools** in one subscription (**€159.20/mo** × 3 mo · **€1,592/yr** Yr 1 — `FOUNDING20` auto-applied on checkout link).
+> [**Start Monthly (€159.20/mo × 3 mo)**](https://buy.stripe.com/3cI5kw4tO3DMdCXdHj6Vq00?prefilled_promo_code=FOUNDING20) · [Start Annual (€1,592/yr Yr 1)](https://buy.stripe.com/5kQ8wI7G04HQgP99r36Vq01?prefilled_promo_code=FOUNDING20) · [Suite Pricing](https://creasework.com/pricing/) · *Dedicated Pro API key bundle across all 7 services provisioned via `hello@creasework.com` · VAT included via Link/Stripe · 1-click cancel.*
 
+- **Suite Pricing & France 2026 Bundle:** [`creasework.com/pricing`](https://creasework.com/pricing/) · [`vatproof.creasework.com/france-2026-readiness`](https://vatproof.creasework.com/france-2026-readiness) *(NOT a certified PDP)*
 - **Free Live GitHub README SVG Badge Generator:** [`creasework.com/badges`](https://creasework.com/badges/) — live ShipCheck + GeoPulse SVG badges for any domain: [![ShipCheck](https://shipcheck.creasework.com/badge/stripe.com.svg)](https://shipcheck.creasework.com/score/stripe.com) [![GeoPulse AI](https://geopulse.creasework.com/badge/tiime.fr.svg)](https://geopulse.creasework.com/score/tiime.fr)
 
 ### Listed Tools by Server (Exact `tools/list` Surface)
@@ -35,7 +38,7 @@ Hosted, zero-setup **Model Context Protocol (MCP)** servers by **Creasework** (`
 - **ShipCheck (6 tools · OAuth 2.1 `1.1.0`):** 6-in-1 website health scorecard (`audit_website`, `create_audit_report`, `add_monitored_site`, `list_monitored_sites`, `delete_monitored_site`, `check_credits`) covering uptime, TLS/SSL expiry, security headers, broken links, SEO/`llms.txt`, and SPF/DMARC/MX DNS.
 - **DocParse (3 tools · OAuth 2.1 `1.1.0`):** Deterministic PDF/image/text invoice & receipt parser → JSON, accounting CSV, or DGFiP 18-column French FEC (`parse_invoice_url`, `parse_invoice_text`, `check_credits`).
 - **LeadLens (3 tools · OAuth 2.1 `1.1.0`):** B2B domain enrichment detecting 56 tech-stack signals, email infrastructure (MX/SPF/DMARC), pricing/careers cues, and GDPR-clean role emails (`enrich_company`, `batch_enrich`, `check_credits`).
-- **VatProof (7 tools · API key `1.0.0`):** Deterministic EU/FR KYB & e-invoicing validator (`verify_eu_vat`, `lookup_french_company`, `validate_iban_bic`, `validate_facturx_xml`, `run_kyb_compliance_check`, `get_free_key`, `check_credits`) using live EU VIES, FR INSEE `recherche-entreprises.api.gouv.fr`, `BigInt` IBAN Mod-97, zero-XXE Factur-X/EN 16931 XML, and optional RFC 3161 proof.
+- **VatProof (7 tools · API key `1.0.0`):** Deterministic EU/FR KYB & e-invoicing validator (`verify_eu_vat`, `lookup_french_company`, `validate_iban_bic`, `validate_facturx_xml`, `run_kyb_compliance_check`, `get_free_key`, `check_credits`) using live EU VIES, FR INSEE `recherche-entreprises.api.gouv.fr`, `BigInt` IBAN Mod-97, zero-XXE Factur-X/EN 16931 XML, and optional RFC 3161 proof · [France 2026 Readiness Bundle](https://vatproof.creasework.com/france-2026-readiness) *(NOT a certified PDP)*.
 
 ---
 
@@ -153,7 +156,7 @@ Every paid plan includes **instant API key delivery on redirect**, **VAT include
 | **LeadLens** *(3 tools · OAuth 2.1)* | [€7.20/mo (€9)](https://leadlens.creasework.com/pricing?ref=github_mcp) | [€31.20/mo (€39)](https://leadlens.creasework.com/pricing?ref=github_mcp) | [€79.20/mo (€99)](https://leadlens.creasework.com/pricing?ref=github_mcp) | [€199.20/mo (€249)](https://leadlens.creasework.com/pricing?ref=github_mcp) |
 | **VatProof** *(7 tools · API key)* | [€7.20/mo (€9)](https://vatproof.creasework.com/pricing?ref=github_mcp) | [€31.20/mo (€39)](https://vatproof.creasework.com/pricing?ref=github_mcp) | [€79.20/mo (€99)](https://vatproof.creasework.com/pricing?ref=github_mcp) | [€199.20/mo (€249)](https://vatproof.creasework.com/pricing?ref=github_mcp) |
 
-> **Founding Member rate:** **20% off your first 3 months auto-applied at checkout** (`FOUNDING20`) across all 7 individual servers. **Save 58% vs separate plans?** The [**Creasework Builder Pass**](https://creasework.com/#builder-pass) covers all 7 services (`€29/mo → €23.20/mo × 3 mo` with `FOUNDING20`, vs `€55.20/mo` Founding / `€69/mo` reg.: 6× Solo + Shotmint Starter, or `€290/yr → €232/yr` Yr 1). Also on **[RapidAPI Marketplace (8 Public APIs)](https://rapidapi.com/team/creasework-creasework-default)**.
+> **Founding Member rate:** **20% off your first 3 months auto-applied at checkout** (`FOUNDING20`) across all 7 individual servers. **Save 58% vs separate plans?** The [**Creasework Builder Pass**](https://creasework.com/pricing/) covers all 7 services with **7/7 instant API keys on redirect** (`€29/mo → €23.20/mo × 3 mo` with `FOUNDING20`, vs `€55.20/mo` Founding / `€69/mo` reg.: 6× Solo + Shotmint Starter, or `€290/yr → €232/yr` Yr 1). Also on **[RapidAPI Marketplace (8 Public APIs)](https://rapidapi.com/team/creasework-creasework-default)**.
 
 ---
 
@@ -161,13 +164,15 @@ Every paid plan includes **instant API key delivery on redirect**, **VAT include
 
 All servers are registered under the DNS-verified `com.creasework.*` namespace on [`registry.modelcontextprotocol.io`](https://registry.modelcontextprotocol.io):
 
-- `com.creasework.shotmint/shotmint` — live `v1.4.0` *(registry `v1.6.0`)* · [`/.well-known/oauth-authorization-server`](https://shotmint.creasework.com/.well-known/oauth-authorization-server) · [`/mcp/server-card`](https://shotmint.creasework.com/mcp/server-card)
+- `com.creasework.shotmint/shotmint` — live `v1.4.0` *(registry `v1.6.1`, `streamable-http`-only, Glama Healthy Grade `B`)* · [`/.well-known/oauth-authorization-server`](https://shotmint.creasework.com/.well-known/oauth-authorization-server) · [`/mcp/server-card`](https://shotmint.creasework.com/mcp/server-card)
 - `com.creasework.geopulse/geopulse` — live `v1.1.0` *(registry `v1.1.0`)* · [`/.well-known/oauth-authorization-server`](https://geopulse.creasework.com/.well-known/oauth-authorization-server) · [`/mcp/server-card`](https://geopulse.creasework.com/mcp/server-card)
 - `com.creasework.regwatch/regwatch` — live `v1.1.0` *(registry `v1.1.0`)* · [`/.well-known/oauth-authorization-server`](https://regwatch.creasework.com/.well-known/oauth-authorization-server) · [`/mcp/server-card`](https://regwatch.creasework.com/mcp/server-card)
 - `com.creasework.shipcheck/shipcheck` — live `v1.1.0` *(registry `v1.1.0`)* · [`/.well-known/oauth-authorization-server`](https://shipcheck.creasework.com/.well-known/oauth-authorization-server) · [`/mcp/server-card`](https://shipcheck.creasework.com/mcp/server-card)
 - `com.creasework.docparse/docparse` — live `v1.1.0` *(registry `v1.1.0`)* · [`/.well-known/oauth-authorization-server`](https://docparse.creasework.com/.well-known/oauth-authorization-server) · [`/mcp/server-card`](https://docparse.creasework.com/mcp/server-card)
 - `com.creasework.leadlens/leadlens` — live `v1.1.0` *(registry `v1.1.0`)* · [`/.well-known/oauth-authorization-server`](https://leadlens.creasework.com/.well-known/oauth-authorization-server) · [`/mcp/server-card`](https://leadlens.creasework.com/mcp/server-card)
-- `com.creasework.vatproof/vatproof` — live `v1.0.0` *(registry `v1.1.0`)* · [`/.well-known/mcp-registry-auth`](https://vatproof.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://vatproof.creasework.com/mcp/server-card)
+- `com.creasework.vatproof/vatproof` — live `v1.0.0` *(registry `v1.1.0`, Glama Healthy Grade `A`)* · [`/.well-known/mcp-registry-auth`](https://vatproof.creasework.com/.well-known/mcp-registry-auth) · [`/mcp/server-card`](https://vatproof.creasework.com/mcp/server-card)
+
+**Glama:** `8/8` indexed (`7/7` Healthy `100%` uptime: `Shotmint 1.6.1` `streamable-http`-only Grade `B`, `6` companions Grade `A`, plus `Zoneproof` frozen).
 
 ---
 
